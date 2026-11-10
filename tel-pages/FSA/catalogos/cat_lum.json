@@ -2,6 +2,7 @@
 	{
 		"id_cumontada" : 2131,
 		"clave_unidad" : "FACA02",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOCACION DE CHAROLA ADICIONAL AL KIT ORIGINAL",
 		"id_cunidad" : 18,
 		"unidad" : "JGO",
@@ -14,6 +15,7 @@
 	{
 		"id_cumontada" : 2132,
 		"clave_unidad" : "FACA03",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUM\/COLO.ETIQ.TIPO BANDERA CABLE F.O.AUTOSOPORTADO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -26,6 +28,7 @@
 	{
 		"id_cumontada" : 2133,
 		"clave_unidad" : "FACA04",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUM\/COL.ETIQ.46X59 EN POSTE CON CABLE DE F.O.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -38,6 +41,7 @@
 	{
 		"id_cumontada" : 2138,
 		"clave_unidad" : "FACA31",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE EMP.FIBRA 1E\/2S HASTA 36 F.O. EN TOTAL",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -50,6 +54,7 @@
 	{
 		"id_cumontada" : 2169,
 		"clave_unidad" : "FAFTOH",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOC.DE TERMINAL OPTICA (FTTH) EN POSTE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -62,6 +67,7 @@
 	{
 		"id_cumontada" : 2190,
 		"clave_unidad" : "FAIAE1",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INSTALACION CABLE EN AEREO DE CLASE 1.",
 		"id_cunidad" : 23,
 		"unidad" : "ML",
@@ -74,6 +80,7 @@
 	{
 		"id_cumontada" : 2217,
 		"clave_unidad" : "FAPS25",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE MADERA  7.6 MTS. 25 EN TERRENO  A\/B",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -86,6 +93,7 @@
 	{
 		"id_cumontada" : 2234,
 		"clave_unidad" : "FARSSN",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "RETENIDA SIMPLE NORMAL CON ANCLA TERRENO  A\/B",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -98,6 +106,7 @@
 	{
 		"id_cumontada" : 2235,
 		"clave_unidad" : "FARSST",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "RETENIDA SIMPLE TROPIC.CON ANCLA TERRENO A\/B",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -110,6 +119,7 @@
 	{
 		"id_cumontada" : 2270,
 		"clave_unidad" : "FCCA02",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOCACION DE CHAROLA ADICIONAL AL KIT ORIGINAL",
 		"id_cunidad" : 18,
 		"unidad" : "JGO",
@@ -122,6 +132,7 @@
 	{
 		"id_cumontada" : 2273,
 		"clave_unidad" : "FCCA05",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUM.HERRAJE PARA CIERRE DE FO EN POSTE CFE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -134,6 +145,7 @@
 	{
 		"id_cumontada" : 2281,
 		"clave_unidad" : "FCCS01",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INTERVENCION A CIERRE.(ABRIR PREP\/SALIDA CERRAR)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -146,6 +158,7 @@
 	{
 		"id_cumontada" : 2283,
 		"clave_unidad" : "FCCS03",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOC.DIV.1:8 FOSC B6 P-F EN CIERRE FOSC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -158,6 +171,7 @@
 	{
 		"id_cumontada" : 2285,
 		"clave_unidad" : "FCCS05",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INST.KIT MULTIPUERTO EN CIERRE DE FO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -170,6 +184,7 @@
 	{
 		"id_cumontada" : 2312,
 		"clave_unidad" : "FCCTED",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COL.CAJA EMPALME DE TRANS.DE CAB.EXT.A INTER. FTTH",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -182,6 +197,7 @@
 	{
 		"id_cumontada" : 2313,
 		"clave_unidad" : "FCCX00",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUM\/COL.CINTA GEL EN2 CAB.DE FOEN 1PUERTO DECIERRE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -194,6 +210,7 @@
 	{
 		"id_cumontada" : 2354,
 		"clave_unidad" : "FCFTOH",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOC.DE TERMINAL OPTICA (FTTH) EN POZO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -206,6 +223,7 @@
 	{
 		"id_cumontada" : 2363,
 		"clave_unidad" : "FCI007",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INSTALACION DE CRUCERO NORMAL (FTTH)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -218,6 +236,7 @@
 	{
 		"id_cumontada" : 2368,
 		"clave_unidad" : "FCI013",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INSTALACION DE 1 DUCTO DE POLIETILENO (FLEXODUCTO)",
 		"id_cunidad" : 23,
 		"unidad" : "ML",
@@ -230,6 +249,7 @@
 	{
 		"id_cumontada" : 2380,
 		"clave_unidad" : "FCI026",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUMINISTRO Y COLOCACIÓN DE SOPORTES",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -242,6 +262,7 @@
 	{
 		"id_cumontada" : 2396,
 		"clave_unidad" : "FCITP1",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "INSTALACION CABLE F.O. CLASE 1 EN DUCTO DE PVC",
 		"id_cunidad" : 23,
 		"unidad" : "ML",
@@ -254,6 +275,7 @@
 	{
 		"id_cumontada" : 2442,
 		"clave_unidad" : "FCTOIN",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOC.TERM.OPT.EN EDIF.POR DERIVACION (FTTH)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -266,6 +288,7 @@
 	{
 		"id_cumontada" : 2446,
 		"clave_unidad" : "FCTSMP",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SUST.SOPOR.MINIPOSTE TIPO DOMO POR CIRCULAR (FTTH)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -278,6 +301,7 @@
 	{
 		"id_cumontada" : 2777,
 		"clave_unidad" : "1000361",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE DE MADERA 7.6 M. 25 FT",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -290,6 +314,7 @@
 	{
 		"id_cumontada" : 2778,
 		"clave_unidad" : "1000362",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE DE MADERA 9.2 M. 30 FT",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -302,6 +327,7 @@
 	{
 		"id_cumontada" : 2779,
 		"clave_unidad" : "1000363",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE DE MADERA 10.7 M. 35 FT",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -314,6 +340,7 @@
 	{
 		"id_cumontada" : 2780,
 		"clave_unidad" : "1000364",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE DE MADERA 12.2 M. 40 FT",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -326,6 +353,7 @@
 	{
 		"id_cumontada" : 2781,
 		"clave_unidad" : "1000365",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "POSTE DE MADERA 13.7 M. 45 FT",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -338,6 +366,7 @@
 	{
 		"id_cumontada" : 2786,
 		"clave_unidad" : "1000371",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ANCLA P\/REMATE ACERO INOXIDABLE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -350,6 +379,7 @@
 	{
 		"id_cumontada" : 2787,
 		"clave_unidad" : "1000372",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ANCLA P\/REMATE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -362,6 +392,7 @@
 	{
 		"id_cumontada" : 2790,
 		"clave_unidad" : "1000377",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ARGOLLA P\/CORDON DE ACOMETIDA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -374,6 +405,7 @@
 	{
 		"id_cumontada" : 2793,
 		"clave_unidad" : "1000381",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CADENA P\/DISTRIBUCION",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -386,6 +418,7 @@
 	{
 		"id_cumontada" : 2797,
 		"clave_unidad" : "1000386",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CRUCERO P\/CABLE MENSAJERO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -398,6 +431,7 @@
 	{
 		"id_cumontada" : 2804,
 		"clave_unidad" : "1000394",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ESCALON DE FIERRO P\/POSTE DE MADERA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -410,6 +444,7 @@
 	{
 		"id_cumontada" : 2810,
 		"clave_unidad" : "1000403",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "GRAPAS PARA ALAMBRE TIERRA",
 		"id_cunidad" : 19,
 		"unidad" : "KG",
@@ -420,8 +455,22 @@
 		"cur_id_constructor" : null
 	},
 	{
+		"id_cumontada" : 2811,
+		"clave_unidad" : "1000404",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "GRAPAS PARA RETENIDA",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 5.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
 		"id_cumontada" : 2815,
 		"clave_unidad" : "1000416",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "REMATE MALICO P\/CAB. AEREOS O 3.1 M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -434,6 +483,7 @@
 	{
 		"id_cumontada" : 2817,
 		"clave_unidad" : "1000418",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "REMATE P\/CABLE DIAMETRO 3.1 MM.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -444,8 +494,22 @@
 		"cur_id_constructor" : null
 	},
 	{
+		"id_cumontada" : 2822,
+		"clave_unidad" : "1000430",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "CINTA 19 MM. NEGRA C\/ADHESIVO PVC",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 10.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "MISCELANEO",
+		"cur_id_constructor" : null
+	},
+	{
 		"id_cumontada" : 2882,
 		"clave_unidad" : "1000526",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HILO DE ENCARRILAMIENTO 1368 M.",
 		"id_cunidad" : 48,
 		"unidad" : "ROL",
@@ -458,6 +522,7 @@
 	{
 		"id_cumontada" : 2916,
 		"clave_unidad" : "1000658",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TABLILLA PARA ETIQUETAS REFLECTIVAS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -470,6 +535,7 @@
 	{
 		"id_cumontada" : 2920,
 		"clave_unidad" : "1000665",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TUBO POLIETILENO ALTA DENSIDAD DIV. VIAS",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -482,6 +548,7 @@
 	{
 		"id_cumontada" : 2925,
 		"clave_unidad" : "1000670",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "PLACA IDENTIFIC. P\/CAB. COB. SUBT.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -494,6 +561,7 @@
 	{
 		"id_cumontada" : 2952,
 		"clave_unidad" : "1000730",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CLAVO GALVANIZADO CABEZA PLANA 25 M",
 		"id_cunidad" : 19,
 		"unidad" : "KG",
@@ -506,6 +574,7 @@
 	{
 		"id_cumontada" : 2957,
 		"clave_unidad" : "1000736",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "LIMPIADOR PARA CABLE RELLENO 0.5 LI",
 		"id_cunidad" : 44,
 		"unidad" : "BTE",
@@ -518,6 +587,7 @@
 	{
 		"id_cumontada" : 2958,
 		"clave_unidad" : "1000750",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "GRAPA PARA CABLE CHICA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -530,6 +600,7 @@
 	{
 		"id_cumontada" : 2959,
 		"clave_unidad" : "1000751",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "GRAPA PARA CABLE MEDIANA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -540,8 +611,35 @@
 		"cur_id_constructor" : null
 	},
 	{
+		"id_cumontada" : 2961,
+		"clave_unidad" : "1000754",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "PROTECTOR PARA CABLE 26 MM.",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 15.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 2962,
+		"clave_unidad" : "1000755",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "PROTECTOR PARA CABLE 40 MM.",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 30.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
 		"id_cumontada" : 2967,
 		"clave_unidad" : "1000762",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE 3M 24 FIBRAS OPTICAS JGO. BASICO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -554,6 +652,7 @@
 	{
 		"id_cumontada" : 2968,
 		"clave_unidad" : "1000763",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "JUEGO DERIVACION 12 F. O. P\/CIERRE 3M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -566,6 +665,7 @@
 	{
 		"id_cumontada" : 2969,
 		"clave_unidad" : "1000765",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ORGANIZADOR EMPALMES 12 F.O. P\/CIERRE 3M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -578,6 +678,7 @@
 	{
 		"id_cumontada" : 2993,
 		"clave_unidad" : "1000804",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "SOPORTE PARA CABLES DE FIBRAS OPTIC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -590,6 +691,7 @@
 	{
 		"id_cumontada" : 3033,
 		"clave_unidad" : "1000902",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "PIJA GALVANIZADA 8 X 51 MM.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -602,6 +704,7 @@
 	{
 		"id_cumontada" : 3034,
 		"clave_unidad" : "1000903",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "PIJA GALVANIZADA 8 X 63 MM.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -614,6 +717,7 @@
 	{
 		"id_cumontada" : 3037,
 		"clave_unidad" : "1000907",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TORNILLO C.P. P\/MAD. GALVAN. 38 MM.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -626,6 +730,7 @@
 	{
 		"id_cumontada" : 3051,
 		"clave_unidad" : "1000966",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE ACERO PARA GUIA Y RETENIDA DE 3T",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -638,6 +743,7 @@
 	{
 		"id_cumontada" : 3052,
 		"clave_unidad" : "1000967",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE ACERO 3.17 MM 1\/8\" FORRO PLASTICO",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -650,6 +756,7 @@
 	{
 		"id_cumontada" : 3483,
 		"clave_unidad" : "1010244",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "FLEJE DE ACERO INOXIDABLE 16 x 0.76",
 		"id_cunidad" : 48,
 		"unidad" : "ROL",
@@ -662,6 +769,7 @@
 	{
 		"id_cumontada" : 3487,
 		"clave_unidad" : "1010389",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "REMATE TIPO PREFORMADO P\/GUIA 3.1 m",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -674,6 +782,7 @@
 	{
 		"id_cumontada" : 3566,
 		"clave_unidad" : "1024613",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA A",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -686,6 +795,7 @@
 	{
 		"id_cumontada" : 3567,
 		"clave_unidad" : "1024614",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA B",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -698,6 +808,7 @@
 	{
 		"id_cumontada" : 3568,
 		"clave_unidad" : "1024615",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA C",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -710,6 +821,7 @@
 	{
 		"id_cumontada" : 3569,
 		"clave_unidad" : "1024616",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA D",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -722,6 +834,7 @@
 	{
 		"id_cumontada" : 3570,
 		"clave_unidad" : "1024617",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA E",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -734,6 +847,7 @@
 	{
 		"id_cumontada" : 3571,
 		"clave_unidad" : "1024618",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA F",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -746,6 +860,7 @@
 	{
 		"id_cumontada" : 3572,
 		"clave_unidad" : "1024619",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA G",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -758,6 +873,7 @@
 	{
 		"id_cumontada" : 3573,
 		"clave_unidad" : "1024620",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA H",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -770,6 +886,7 @@
 	{
 		"id_cumontada" : 3574,
 		"clave_unidad" : "1024621",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA I",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -782,6 +899,7 @@
 	{
 		"id_cumontada" : 3576,
 		"clave_unidad" : "1024652",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA J",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -794,6 +912,7 @@
 	{
 		"id_cumontada" : 3577,
 		"clave_unidad" : "1024653",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA K",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -806,6 +925,7 @@
 	{
 		"id_cumontada" : 3578,
 		"clave_unidad" : "1024654",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA L",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -818,6 +938,7 @@
 	{
 		"id_cumontada" : 3579,
 		"clave_unidad" : "1024655",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -830,6 +951,7 @@
 	{
 		"id_cumontada" : 3580,
 		"clave_unidad" : "1024656",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA N",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -842,6 +964,7 @@
 	{
 		"id_cumontada" : 3581,
 		"clave_unidad" : "1024658",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA O",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -854,6 +977,7 @@
 	{
 		"id_cumontada" : 3582,
 		"clave_unidad" : "1024659",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA P",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -866,6 +990,7 @@
 	{
 		"id_cumontada" : 3583,
 		"clave_unidad" : "1024660",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA Q",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -878,6 +1003,7 @@
 	{
 		"id_cumontada" : 3584,
 		"clave_unidad" : "1024661",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA R",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -890,6 +1016,7 @@
 	{
 		"id_cumontada" : 3585,
 		"clave_unidad" : "1024662",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA S",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -902,6 +1029,7 @@
 	{
 		"id_cumontada" : 3586,
 		"clave_unidad" : "1024663",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA T",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -914,6 +1042,7 @@
 	{
 		"id_cumontada" : 3587,
 		"clave_unidad" : "1024664",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA U",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -926,6 +1055,7 @@
 	{
 		"id_cumontada" : 3588,
 		"clave_unidad" : "1024665",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA V",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -938,6 +1068,7 @@
 	{
 		"id_cumontada" : 3590,
 		"clave_unidad" : "1024668",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA X",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -950,6 +1081,7 @@
 	{
 		"id_cumontada" : 3591,
 		"clave_unidad" : "1024669",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA Y",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -962,6 +1094,7 @@
 	{
 		"id_cumontada" : 3592,
 		"clave_unidad" : "1024670",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA Z",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -974,6 +1107,7 @@
 	{
 		"id_cumontada" : 3593,
 		"clave_unidad" : "1024671",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 1",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -986,6 +1120,7 @@
 	{
 		"id_cumontada" : 3594,
 		"clave_unidad" : "1024672",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 2",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -998,6 +1133,7 @@
 	{
 		"id_cumontada" : 3595,
 		"clave_unidad" : "1024673",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 3",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1010,6 +1146,7 @@
 	{
 		"id_cumontada" : 3596,
 		"clave_unidad" : "1024674",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 4",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1022,6 +1159,7 @@
 	{
 		"id_cumontada" : 3597,
 		"clave_unidad" : "1024675",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 5",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1034,6 +1172,7 @@
 	{
 		"id_cumontada" : 3598,
 		"clave_unidad" : "1024676",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 6",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1046,6 +1185,7 @@
 	{
 		"id_cumontada" : 3599,
 		"clave_unidad" : "1024677",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 7",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1058,6 +1198,7 @@
 	{
 		"id_cumontada" : 3600,
 		"clave_unidad" : "1024678",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 8",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1070,6 +1211,7 @@
 	{
 		"id_cumontada" : 3601,
 		"clave_unidad" : "1024679",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 9",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1082,6 +1224,7 @@
 	{
 		"id_cumontada" : 3602,
 		"clave_unidad" : "1024680",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM NUM 0",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1094,6 +1237,7 @@
 	{
 		"id_cumontada" : 3766,
 		"clave_unidad" : "1028663",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CHAROLA EMPALME FOSC 450 A\/BS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1106,6 +1250,7 @@
 	{
 		"id_cumontada" : 3768,
 		"clave_unidad" : "1028665",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT P\/INST CIERRE FOSC SE400\/450 EN POST",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1118,6 +1263,7 @@
 	{
 		"id_cumontada" : 3776,
 		"clave_unidad" : "1028772",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE EMPALME 24 F.O. 2178-S",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1130,6 +1276,7 @@
 	{
 		"id_cumontada" : 3785,
 		"clave_unidad" : "1028954",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "MANGA TERMOC 2.5MM DCX60MM L PROT E",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1142,6 +1289,7 @@
 	{
 		"id_cumontada" : 3798,
 		"clave_unidad" : "1029384",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "LUBRICANTE PARA CABLEADO INTERIOR",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1154,6 +1302,7 @@
 	{
 		"id_cumontada" : 3820,
 		"clave_unidad" : "1029881",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CINCHO DE 70 CM",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1166,6 +1315,7 @@
 	{
 		"id_cumontada" : 4074,
 		"clave_unidad" : "1034255",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE EMPALME FO FOSC 450 BS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1178,6 +1328,7 @@
 	{
 		"id_cumontada" : 4075,
 		"clave_unidad" : "1034256",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DIVISOR 1:8 FOSC 450 B6-P-F (SPLITTER)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1190,6 +1341,7 @@
 	{
 		"id_cumontada" : 4076,
 		"clave_unidad" : "1034257",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMINAL OF BC-SC\/UPC-U-1:8",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1202,6 +1354,7 @@
 	{
 		"id_cumontada" : 4079,
 		"clave_unidad" : "1034324",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CHAROLA P\/EMPALME FOSC 350C",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1214,6 +1367,7 @@
 	{
 		"id_cumontada" : 4080,
 		"clave_unidad" : "1034325",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE DE EMPALME FOSC 350C C\/1CHAROLA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1226,6 +1380,7 @@
 	{
 		"id_cumontada" : 4095,
 		"clave_unidad" : "1034611",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMINAL OPTICA AEREA 1X8\/SCUPC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1238,6 +1393,7 @@
 	{
 		"id_cumontada" : 4112,
 		"clave_unidad" : "1034992",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HEBILLA PARA FLEJE METALICO 5\/8",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1250,6 +1406,7 @@
 	{
 		"id_cumontada" : 4117,
 		"clave_unidad" : "1035385",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE CON 6 FO TIPO IOAN-R",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1262,6 +1419,7 @@
 	{
 		"id_cumontada" : 4118,
 		"clave_unidad" : "1035387",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48 F.O PRECONECTO CON\/SCUPC 70M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1274,6 +1432,7 @@
 	{
 		"id_cumontada" : 4119,
 		"clave_unidad" : "1035388",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48 F.O PRECONECTO CON\/SCUPC 110M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1286,6 +1445,7 @@
 	{
 		"id_cumontada" : 4120,
 		"clave_unidad" : "1035389",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48 F.O PRECONECTO CON\/SCUPC 150M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1298,6 +1458,7 @@
 	{
 		"id_cumontada" : 4123,
 		"clave_unidad" : "1035442",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMINAL OPTICA 16 PTOS SCUPC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1310,6 +1471,7 @@
 	{
 		"id_cumontada" : 4125,
 		"clave_unidad" : "1035453",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 F.O PRECONECTO CON\/SCUPC 70M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1322,6 +1484,7 @@
 	{
 		"id_cumontada" : 4126,
 		"clave_unidad" : "1035454",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 F.O PRECONECTO CON\/SCUPC 110M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1334,6 +1497,7 @@
 	{
 		"id_cumontada" : 4127,
 		"clave_unidad" : "1035455",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 F.O PRECONECTO CON\/SCUPC 150M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1346,6 +1510,7 @@
 	{
 		"id_cumontada" : 4129,
 		"clave_unidad" : "1035458",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TER\/OPT EDIF C\/SPLITTER 1X8 SC\/UPC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1358,6 +1523,7 @@
 	{
 		"id_cumontada" : 4130,
 		"clave_unidad" : "1035460",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA DE TRANSICIÓN DE CABLE OPTICOS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1370,6 +1536,7 @@
 	{
 		"id_cumontada" : 4135,
 		"clave_unidad" : "1035781",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "PLATIN MINIPOST INST OCUL P\/TERM OP OFDC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1382,6 +1549,7 @@
 	{
 		"id_cumontada" : 4136,
 		"clave_unidad" : "1035782",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DOMO MINIPOST INST OCULT P\/TERM OPT OFDC",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1394,6 +1562,7 @@
 	{
 		"id_cumontada" : 4146,
 		"clave_unidad" : "1035909",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "JGO REINT P\/1CABLE FO P\/CIERRE FOSC 350C",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1406,6 +1575,7 @@
 	{
 		"id_cumontada" : 4147,
 		"clave_unidad" : "1035950",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TRANSICION HASTA 6 FIBRAS OPTICAS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1418,6 +1588,7 @@
 	{
 		"id_cumontada" : 4149,
 		"clave_unidad" : "1036117",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "JGO REINT P\/1CABLE FO P\/CIERRE FOSC450BS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1430,6 +1601,7 @@
 	{
 		"id_cumontada" : 4162,
 		"clave_unidad" : "1036472",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT P\/INST CIERRE FOSC 350 C EN POSTE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1442,6 +1614,7 @@
 	{
 		"id_cumontada" : 4165,
 		"clave_unidad" : "1036713",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CINTURON ACERO INOXI 20CM LAR\/4.6MM",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1454,6 +1627,7 @@
 	{
 		"id_cumontada" : 4166,
 		"clave_unidad" : "1036714",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CINTURON ACERO INOXI 36CM LAR\/4.6MM",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1466,6 +1640,7 @@
 	{
 		"id_cumontada" : 4211,
 		"clave_unidad" : "1038928",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ETIQ ADH AMA P\/PST 46X59CM P\/SE? CA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1478,6 +1653,7 @@
 	{
 		"id_cumontada" : 4212,
 		"clave_unidad" : "1038929",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ETIQ AMA TPO BAND 8.5X20CM P\/SEÑ CAB AER",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1490,6 +1666,7 @@
 	{
 		"id_cumontada" : 4225,
 		"clave_unidad" : "1039595",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DUCTO PEAD 35MM NEGRO",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1502,6 +1679,7 @@
 	{
 		"id_cumontada" : 4240,
 		"clave_unidad" : "1039922",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT INST P1 ENT MLTI PTO P\/CIER FSC 350C",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1514,6 +1692,7 @@
 	{
 		"id_cumontada" : 4241,
 		"clave_unidad" : "1039923",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT INST P1 ENT MLTI PTO P\/CIER FSC 450B",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1526,6 +1705,7 @@
 	{
 		"id_cumontada" : 4242,
 		"clave_unidad" : "1039924",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT INST P\/1 ENT MLTI PTO P\/CIER 2178L\/S",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1538,6 +1718,7 @@
 	{
 		"id_cumontada" : 4296,
 		"clave_unidad" : "1043413",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DIVISOR OPT 1:4 F1BRAS UNIMOD 1.5M\/LARGO",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1550,6 +1731,7 @@
 	{
 		"id_cumontada" : 4376,
 		"clave_unidad" : "1045853",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE LUCIERN P\/EMP CBLS FO FFD2000LX-T",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1562,6 +1744,7 @@
 	{
 		"id_cumontada" : 4377,
 		"clave_unidad" : "1045854",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE CHAROLAS MODELO: WP10745T",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1574,6 +1757,7 @@
 	{
 		"id_cumontada" : 4378,
 		"clave_unidad" : "1045856",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT EMPAQUES P\/DERIVACION CABLE 6MM DIAM",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1586,6 +1770,7 @@
 	{
 		"id_cumontada" : 4379,
 		"clave_unidad" : "1045857",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : " KIT DERIVACION PARA CABLE EXTERIOR 12 MM",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1598,6 +1783,7 @@
 	{
 		"id_cumontada" : 4391,
 		"clave_unidad" : "1046555",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 4 FO DIELEC\/AEREO FIG-8 AFDTP-1",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1610,6 +1796,7 @@
 	{
 		"id_cumontada" : 4500,
 		"clave_unidad" : "1049143",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJE FIJAC CIERR OPTIC FOSC 350C",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1622,6 +1809,7 @@
 	{
 		"id_cumontada" : 4501,
 		"clave_unidad" : "1049144",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJE FIJAC CIERR OPTIC FOSC450BS",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1634,6 +1822,7 @@
 	{
 		"id_cumontada" : 4503,
 		"clave_unidad" : "1049152",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJ TEN TPOD SUJ GUIA CBLE PST",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1646,6 +1835,7 @@
 	{
 		"id_cumontada" : 4504,
 		"clave_unidad" : "1049154",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMIN OPTIC AERE 1X8\/SCUPC MAD\/CFE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1658,6 +1848,7 @@
 	{
 		"id_cumontada" : 4525,
 		"clave_unidad" : "1049753",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 4FO DIEL SUBTERRA TIPO SFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1670,6 +1861,7 @@
 	{
 		"id_cumontada" : 4526,
 		"clave_unidad" : "1049754",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6FO DIEL SUBTERRA TIPO SFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1682,6 +1874,7 @@
 	{
 		"id_cumontada" : 4527,
 		"clave_unidad" : "1049755",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 12FO DIEL SUBTERRA TIPO SFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1694,6 +1887,7 @@
 	{
 		"id_cumontada" : 4528,
 		"clave_unidad" : "1049756",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 24FO DIELEC SUBTERRA TIPO SFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1706,6 +1900,7 @@
 	{
 		"id_cumontada" : 4534,
 		"clave_unidad" : "1049783",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6FO DIEL AÉREO FIG.8 TIP.AFDTP-2UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1718,6 +1913,7 @@
 	{
 		"id_cumontada" : 4644,
 		"clave_unidad" : "1051352",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 4FO DIEL SUBT TIPO SFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1730,6 +1926,7 @@
 	{
 		"id_cumontada" : 4645,
 		"clave_unidad" : "1051353",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6FO DIEL SUBT TIPO SFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1742,6 +1939,7 @@
 	{
 		"id_cumontada" : 4646,
 		"clave_unidad" : "1051354",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 12FO DIEL SUBT T-SFDTP-2 UT F",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1754,6 +1952,7 @@
 	{
 		"id_cumontada" : 4647,
 		"clave_unidad" : "1051355",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 24FO DIEL SUBT TIPO SFDTP-2 F",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1766,6 +1965,7 @@
 	{
 		"id_cumontada" : 4648,
 		"clave_unidad" : "1051357",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48 FO DIEL SUBT TIPO SFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1778,6 +1978,7 @@
 	{
 		"id_cumontada" : 4649,
 		"clave_unidad" : "1051359",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 FO DIEL SUBT TIPO SFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1790,6 +1991,7 @@
 	{
 		"id_cumontada" : 4650,
 		"clave_unidad" : "1051361",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 4FO DIEL AÉ FIG8 T AFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1802,6 +2004,7 @@
 	{
 		"id_cumontada" : 4651,
 		"clave_unidad" : "1051362",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6FO DIEL AÉ FIG8 T AFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1814,6 +2017,7 @@
 	{
 		"id_cumontada" : 4652,
 		"clave_unidad" : "1051363",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 12FO DIEL A FIG8 T-AFDTP-2 UT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1826,6 +2030,7 @@
 	{
 		"id_cumontada" : 4653,
 		"clave_unidad" : "1051364",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 24FO DIEL AÉR FIG8 T-AFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1838,6 +2043,7 @@
 	{
 		"id_cumontada" : 4654,
 		"clave_unidad" : "1051366",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48FO DIEL AÉR FIG8 T-AFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1850,6 +2056,7 @@
 	{
 		"id_cumontada" : 4655,
 		"clave_unidad" : "1051368",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96FO DIEL AÉR FIG8 T-AFDTP-2",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1862,6 +2069,7 @@
 	{
 		"id_cumontada" : 4657,
 		"clave_unidad" : "1051370",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6 FO TM-1 ARMADO FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1874,6 +2082,7 @@
 	{
 		"id_cumontada" : 4658,
 		"clave_unidad" : "1051371",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 12 FO TM-1 ARMADO FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1886,6 +2095,7 @@
 	{
 		"id_cumontada" : 4659,
 		"clave_unidad" : "1051372",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 24 FO TM-1 ARMADO FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1898,6 +2108,7 @@
 	{
 		"id_cumontada" : 4662,
 		"clave_unidad" : "1051385",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 6 FO TM-6 ARMADO FIG.8 FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1910,6 +2121,7 @@
 	{
 		"id_cumontada" : 4663,
 		"clave_unidad" : "1051386",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 12 FO TM-6 ARMADO FIG.8 FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1922,6 +2134,7 @@
 	{
 		"id_cumontada" : 4664,
 		"clave_unidad" : "1051387",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE  24 FO TM-6 ARMADO FIG.8 FO\/Y",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1934,6 +2147,7 @@
 	{
 		"id_cumontada" : 4665,
 		"clave_unidad" : "1051389",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48FO TM-6 ARMADA FIG8 FO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1946,6 +2160,7 @@
 	{
 		"id_cumontada" : 4667,
 		"clave_unidad" : "1051394",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "C.OADSS40.CX86.SDL.DL48 SMFBK.WRLFO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1958,6 +2173,7 @@
 	{
 		"id_cumontada" : 4668,
 		"clave_unidad" : "1051398",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "C.OADSS70.CX87.SDL.DL48 SMFBK.WRLFO\/YF",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -1970,6 +2186,7 @@
 	{
 		"id_cumontada" : 4708,
 		"clave_unidad" : "1051912",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMIN FNAL CORR SSC2811-SM-8 C_SPLIT1:8",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1982,6 +2199,7 @@
 	{
 		"id_cumontada" : 4709,
 		"clave_unidad" : "1051913",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMI INTERM SSC2811-SM-9U SPLIT1:9 DESB",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -1994,6 +2212,7 @@
 	{
 		"id_cumontada" : 4711,
 		"clave_unidad" : "1051918",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CONE FASTCONNECT 2 EXTR 5M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2006,6 +2225,7 @@
 	{
 		"id_cumontada" : 4712,
 		"clave_unidad" : "1051919",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNECT 2 EXTR 50M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2018,6 +2238,7 @@
 	{
 		"id_cumontada" : 4713,
 		"clave_unidad" : "1051920",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 100M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2030,6 +2251,7 @@
 	{
 		"id_cumontada" : 4714,
 		"clave_unidad" : "1051921",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 150M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2042,6 +2264,7 @@
 	{
 		"id_cumontada" : 4715,
 		"clave_unidad" : "1051922",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 200M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2054,6 +2277,7 @@
 	{
 		"id_cumontada" : 4716,
 		"clave_unidad" : "1051923",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 300M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2066,6 +2290,7 @@
 	{
 		"id_cumontada" : 4717,
 		"clave_unidad" : "1051924",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 350M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2078,6 +2303,7 @@
 	{
 		"id_cumontada" : 4917,
 		"clave_unidad" : "1052740",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DIVISOR ÓPTICO 1:2 (SPLITTER)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2090,6 +2316,7 @@
 	{
 		"id_cumontada" : 4926,
 		"clave_unidad" : "1053047",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE DE EMPALME FO CRM-5811 (FOSC450 CORMAC)",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2102,6 +2329,7 @@
 	{
 		"id_cumontada" : 4940,
 		"clave_unidad" : "1053084",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE DE EMPALME P\/FO FIREFLAY *SNAP",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2114,6 +2342,7 @@
 	{
 		"id_cumontada" : 4952,
 		"clave_unidad" : "1051917",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DIVISOR 1:2 CIERRE CEDOHUBBOX SSC2802TM8",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2126,6 +2355,7 @@
 	{
 		"id_cumontada" : 4955,
 		"clave_unidad" : "1053230",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DISTR 5MM PRE-100M ESCA-ASCA ZT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2138,6 +2368,7 @@
 	{
 		"id_cumontada" : 4968,
 		"clave_unidad" : "1051916",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CHAROLA 24EMP CIER CEDOHUBBOX SSC2802TM8",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2150,6 +2381,7 @@
 	{
 		"id_cumontada" : 4977,
 		"clave_unidad" : "1048563",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT SOP MET INST CIE LUCIERNA PARED\/PSTE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2162,6 +2394,7 @@
 	{
 		"id_cumontada" : 4980,
 		"clave_unidad" : "FAFDTS",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "COLOCACION DE DIVISOR 1:2",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2174,6 +2407,7 @@
 	{
 		"id_cumontada" : 4983,
 		"clave_unidad" : "1053085",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT BANDEJA DE EMPALME 24 F.O. *SNAP",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2186,6 +2420,7 @@
 	{
 		"id_cumontada" : 5002,
 		"clave_unidad" : "1053233",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DISTR 5MM PRE-250M ESCA-ASCA ZT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2198,6 +2433,7 @@
 	{
 		"id_cumontada" : 5003,
 		"clave_unidad" : "1053232",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DISTR 5MM PRE-200M ESCA-ASCA ZT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2210,6 +2446,7 @@
 	{
 		"id_cumontada" : 5007,
 		"clave_unidad" : "1053057",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 600M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2222,6 +2459,7 @@
 	{
 		"id_cumontada" : 5010,
 		"clave_unidad" : "1053229",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DIST 5MM PREC-50M ESCA-ASCA ZTE",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2234,6 +2472,7 @@
 	{
 		"id_cumontada" : 5011,
 		"clave_unidad" : "1053210",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "REMAT ABRAZ MALIC PLAS CAB DIST ADSS5MM",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2246,6 +2485,7 @@
 	{
 		"id_cumontada" : 5012,
 		"clave_unidad" : "1053054",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNECT 2 EXTR 80M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2258,6 +2498,7 @@
 	{
 		"id_cumontada" : 5018,
 		"clave_unidad" : "1053053",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERR PRECON HUBBOX SSC2802TM8 P\/4DIV1X2",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2270,6 +2511,7 @@
 	{
 		"id_cumontada" : 5698,
 		"clave_unidad" : "1053307",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 110M FH",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2282,6 +2524,7 @@
 	{
 		"id_cumontada" : 5703,
 		"clave_unidad" : "1053308",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 150M FH",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2294,6 +2537,7 @@
 	{
 		"id_cumontada" : 5710,
 		"clave_unidad" : "1053317",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN3.2MM F G657A2 B6A2LSZH 300MFH",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2306,6 +2550,7 @@
 	{
 		"id_cumontada" : 5712,
 		"clave_unidad" : "1053246",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "REMATE PREFORMADO CABLE REDONDO 5 MM ZTE",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2318,6 +2563,7 @@
 	{
 		"id_cumontada" : 5718,
 		"clave_unidad" : "1053234",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DISTR 5MM PRE-300M ESCA-ASCA ZT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2330,6 +2576,7 @@
 	{
 		"id_cumontada" : 5719,
 		"clave_unidad" : "1053231",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DISTR 5MM PRE-150M ESCA-ASCA ZT",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2342,6 +2589,7 @@
 	{
 		"id_cumontada" : 5720,
 		"clave_unidad" : "1053228",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DIST 5MM PREC-5M ESCA-ASCA ZTE",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2354,6 +2602,7 @@
 	{
 		"id_cumontada" : 5724,
 		"clave_unidad" : "1053056",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 250M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2366,6 +2615,7 @@
 	{
 		"id_cumontada" : 5735,
 		"clave_unidad" : "1053222",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-50M ESCA-ESCA ZTE",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2378,6 +2628,7 @@
 	{
 		"id_cumontada" : 5736,
 		"clave_unidad" : "1053223",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-100M ESCA-ESCA ZT",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2390,6 +2641,7 @@
 	{
 		"id_cumontada" : 5737,
 		"clave_unidad" : "1053224",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-150M ESCA-ESCA ZT",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2402,6 +2654,7 @@
 	{
 		"id_cumontada" : 5738,
 		"clave_unidad" : "1053225",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-200M ESCA-ESCA ZT",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2414,6 +2667,7 @@
 	{
 		"id_cumontada" : 5756,
 		"clave_unidad" : "1053055",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DISTR C\/CON FASTCONNEC 2 EXTR 120M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2426,6 +2680,7 @@
 	{
 		"id_cumontada" : 5759,
 		"clave_unidad" : "1053060",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DIST SUBT DUALEND FASTCONNECT 100M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2438,6 +2693,7 @@
 	{
 		"id_cumontada" : 5760,
 		"clave_unidad" : "1053059",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DIST SUBTE DUALEND FASTCONNECT 80M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2450,6 +2706,7 @@
 	{
 		"id_cumontada" : 5763,
 		"clave_unidad" : "1052739",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMINAL OPTICA 1 SPLITTER 1:16",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2462,6 +2719,7 @@
 	{
 		"id_cumontada" : 5764,
 		"clave_unidad" : "1053094",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DIST SUBT DUALEND FASTCONNECT 250M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2474,6 +2732,7 @@
 	{
 		"id_cumontada" : 5765,
 		"clave_unidad" : "1053245",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "FEBI 9 PUERTOS CON UN DIVISOR 1X8 ZTE",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2486,6 +2745,7 @@
 	{
 		"id_cumontada" : 5778,
 		"clave_unidad" : "1035386",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE CON 12 FO TIPO IOAN-R",
 		"id_cunidad" : 1,
 		"unidad" : "M",
@@ -2498,6 +2758,7 @@
 	{
 		"id_cumontada" : 5782,
 		"clave_unidad" : "1038920",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ROLLO CINTA GEL P\/CIERRES F.O.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2510,6 +2771,7 @@
 	{
 		"id_cumontada" : 5784,
 		"clave_unidad" : "1044607",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ETIQ REFL 15X15 MM P\/IDE CJA TERM OPT INT",
 		"id_cunidad" : 53,
 		"unidad" : "BSA",
@@ -2522,6 +2784,7 @@
 	{
 		"id_cumontada" : 5785,
 		"clave_unidad" : "FN24S1",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Secundaria 0-100 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2534,6 +2797,7 @@
 	{
 		"id_cumontada" : 5786,
 		"clave_unidad" : "FN24S2",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Secundaria 101-299 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2546,6 +2810,7 @@
 	{
 		"id_cumontada" : 5787,
 		"clave_unidad" : "FN24S3",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Secundaria 300-500 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2558,6 +2823,7 @@
 	{
 		"id_cumontada" : 5788,
 		"clave_unidad" : "FN24PV",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Plusvalía por Construcción Adicional de 50 m de cable de F.O.>  500m",
 		"id_cunidad" : 57,
 		"unidad" : "TRAMO",
@@ -2570,6 +2836,7 @@
 	{
 		"id_cumontada" : 5792,
 		"clave_unidad" : "1053207",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMINAL OPT DESB INT 1:9 SCUPC CAB30MHW",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2582,6 +2849,7 @@
 	{
 		"id_cumontada" : 5798,
 		"clave_unidad" : "01000377",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "ARGOLLA P\/CORDON DE ACOMETIDA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2594,6 +2862,7 @@
 	{
 		"id_cumontada" : 5799,
 		"clave_unidad" : "01000751",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "GRAPA CABLE MEDIANA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2606,6 +2875,7 @@
 	{
 		"id_cumontada" : 5800,
 		"clave_unidad" : "01034992",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HEBILLA PARA FLEJE METALICO 5\/8\"",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2618,6 +2888,7 @@
 	{
 		"id_cumontada" : 5801,
 		"clave_unidad" : "01000381",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CADENA PARA DISTRIBUCION",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2630,6 +2901,7 @@
 	{
 		"id_cumontada" : 5802,
 		"clave_unidad" : "01000730",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CLAVO GALV. CABEZA PLANA 25 MM.",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2642,6 +2914,7 @@
 	{
 		"id_cumontada" : 5803,
 		"clave_unidad" : "01000403",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "GRAPA PARA ALAMBRE DE TIERRA",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2654,6 +2927,7 @@
 	{
 		"id_cumontada" : 5804,
 		"clave_unidad" : "01010244",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "FLEJE METALICO TIPO 316 DE 5\/8 POSTE SOL",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2666,6 +2940,7 @@
 	{
 		"id_cumontada" : 5805,
 		"clave_unidad" : "01049152",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJ TEN TPO\"D\" SUJ GUIA CBLE PSTE CFE",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2678,6 +2953,7 @@
 	{
 		"id_cumontada" : 5808,
 		"clave_unidad" : "1053061",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DIST SUBT DUALEND FASTCONNECT 120M",
 		"id_cunidad" : 4,
 		"unidad" : "PZA",
@@ -2690,6 +2966,7 @@
 	{
 		"id_cumontada" : 5811,
 		"clave_unidad" : "1053092",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE DIST SUBT DUALEND FASTCONNECT 150M",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2702,9 +2979,10 @@
 	{
 		"id_cumontada" : 5812,
 		"clave_unidad" : "1053087",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT SOPORTE EN POSTE DEL CIERRE *SNAP",
-		"id_cunidad" : 0,
-		"unidad" : null,
+		"id_cunidad" : 60,
+		"unidad" : "KIT",
 		"tipo" : "SIATEL",
 		"precio_unitario" : 359.0,
 		"tipo_costeo" : "MATERIALES",
@@ -2714,6 +2992,7 @@
 	{
 		"id_cumontada" : 5818,
 		"clave_unidad" : "1054130",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE DE EMPALME FO CRM-6808B",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2726,6 +3005,7 @@
 	{
 		"id_cumontada" : 5821,
 		"clave_unidad" : "1053089",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE REETRADA DE 16MM *SNAP",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2738,6 +3018,7 @@
 	{
 		"id_cumontada" : 5831,
 		"clave_unidad" : "1053244",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "FEBI 10 PUERTOS DIV 1X9 (70\/30) ZTE",
 		"id_cunidad" : 0,
 		"unidad" : null,
@@ -2750,6 +3031,7 @@
 	{
 		"id_cumontada" : 5832,
 		"clave_unidad" : "FN24P1",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Principal 0-100 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2762,6 +3044,7 @@
 	{
 		"id_cumontada" : 5833,
 		"clave_unidad" : "FN24P2",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Principal 101-299 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2774,6 +3057,7 @@
 	{
 		"id_cumontada" : 5834,
 		"clave_unidad" : "FN24P3",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Construcción Terminal Óptica Red Principal 300-500 metros N-24",
 		"id_cunidad" : 56,
 		"unidad" : "TER",
@@ -2786,6 +3070,7 @@
 	{
 		"id_cumontada" : 5840,
 		"clave_unidad" : "1054183",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE CHAROLA ADICIONAL CRM-6808B",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2798,6 +3083,7 @@
 	{
 		"id_cumontada" : 5841,
 		"clave_unidad" : "1053091",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE REETRADA MULTIPUERTO *SNAP",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2810,6 +3096,7 @@
 	{
 		"id_cumontada" : 5842,
 		"clave_unidad" : "1053043",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE INSTALACION PARA PARED Y POSTE (FOSC450 CORMAC)",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2822,6 +3109,7 @@
 	{
 		"id_cumontada" : 5843,
 		"clave_unidad" : "1052551",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 FO PRECONEC CON\/SCUPC 70M S\/FO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2834,6 +3122,7 @@
 	{
 		"id_cumontada" : 5844,
 		"clave_unidad" : "1052563",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 FO PRECONEC CON\/SCUPC 150M S\/FO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2846,6 +3135,7 @@
 	{
 		"id_cumontada" : 5845,
 		"clave_unidad" : "1052981",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT D INST P\/PTO SEC DIAMET 7.9 A 17.5MM (FOSC450 CORMAC)",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2858,6 +3148,7 @@
 	{
 		"id_cumontada" : 5846,
 		"clave_unidad" : "1053086",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJ FIJ CIER OP SNAP CAB FIG8 P CFE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2870,6 +3161,7 @@
 	{
 		"id_cumontada" : 5847,
 		"clave_unidad" : "1053042",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT D INST P\/PTO SEC DIAMET DE 6 A 8 MM (FOSC450 CORMAC)",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2882,6 +3174,7 @@
 	{
 		"id_cumontada" : 5848,
 		"clave_unidad" : "1053090",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE REETRADA DE 19MM *SNAP",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2894,6 +3187,7 @@
 	{
 		"id_cumontada" : 5849,
 		"clave_unidad" : "1054131",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE GROMMETS 6 A 14 MM DE DIÁMETRO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2906,6 +3200,7 @@
 	{
 		"id_cumontada" : 5850,
 		"clave_unidad" : "1054182",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "KIT DE GROMMETS 14 A 18 MM DE DIÁMETRO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2918,6 +3213,7 @@
 	{
 		"id_cumontada" : 5851,
 		"clave_unidad" : "1052273",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TERMINAL ÓPTICA AÉREA",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2930,6 +3226,7 @@
 	{
 		"id_cumontada" : 5852,
 		"clave_unidad" : "1052550",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 48 FO PRECON.  CON\/SCUPC 110M S\/FO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2942,6 +3239,7 @@
 	{
 		"id_cumontada" : 5853,
 		"clave_unidad" : "1052562",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE 96 FO PRECONEC CON\/SCUPC 110M S\/FO",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2954,6 +3252,7 @@
 	{
 		"id_cumontada" : 5855,
 		"clave_unidad" : "FN24TO",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro Terminal Óptica",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2966,6 +3265,7 @@
 	{
 		"id_cumontada" : 5856,
 		"clave_unidad" : "FN24FA",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Cable de Fibra Óptica Aérea N-24   ",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2978,6 +3278,7 @@
 	{
 		"id_cumontada" : 5857,
 		"clave_unidad" : "FN24FS",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Cable de Fibra Óptica Subterránea N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -2990,6 +3291,7 @@
 	{
 		"id_cumontada" : 5858,
 		"clave_unidad" : "FN24EB",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Etiqueta Tipo Bandera para Cable de F.O. Aérea N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3002,6 +3304,7 @@
 	{
 		"id_cumontada" : 5859,
 		"clave_unidad" : "FN24CE",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Cierre Empalme F.O. N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3014,6 +3317,7 @@
 	{
 		"id_cumontada" : 5860,
 		"clave_unidad" : "FN24CA",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Charola Adicional N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3026,6 +3330,7 @@
 	{
 		"id_cumontada" : 5861,
 		"clave_unidad" : "FN24DO",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro Divisor Óptico en Cierre de Empalme FOSC N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3038,6 +3343,7 @@
 	{
 		"id_cumontada" : 5862,
 		"clave_unidad" : "FN24HC",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de kit herraje cierre en poste o guia de acero N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3050,6 +3356,7 @@
 	{
 		"id_cumontada" : 5863,
 		"clave_unidad" : "FN24PM",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Poste de Madera Cualquier Altura N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3062,6 +3369,7 @@
 	{
 		"id_cumontada" : 5864,
 		"clave_unidad" : "FN24DP",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de Domo y Platina N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3074,6 +3382,7 @@
 	{
 		"id_cumontada" : 5865,
 		"clave_unidad" : "FN24AR",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro Cable Riser N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3086,6 +3395,7 @@
 	{
 		"id_cumontada" : 5866,
 		"clave_unidad" : "FN24CC",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de cable de acero para Crucero o Retenida N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3098,6 +3408,7 @@
 	{
 		"id_cumontada" : 5867,
 		"clave_unidad" : "FN24TS",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de tubo flexoducto subdivision de vias N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3110,6 +3421,7 @@
 	{
 		"id_cumontada" : 5868,
 		"clave_unidad" : "FN24KR",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Suministro de kit de reintervencion cierre F.O. N-24",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3122,6 +3434,7 @@
 	{
 		"id_cumontada" : 5869,
 		"clave_unidad" : "1053316",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN3.2MM F G657A2 B6A2LSZH 250MFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3134,6 +3447,7 @@
 	{
 		"id_cumontada" : 5870,
 		"clave_unidad" : "1053321",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJ TER INTSC\/UPC DP AF10P FITTB515BDBFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3146,6 +3460,7 @@
 	{
 		"id_cumontada" : 5871,
 		"clave_unidad" : "1053219",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "1: 2 MINI SPLITTER PARA HUB-FEB H ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3158,6 +3473,7 @@
 	{
 		"id_cumontada" : 5872,
 		"clave_unidad" : "1053305",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT.50M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3170,6 +3486,7 @@
 	{
 		"id_cumontada" : 5873,
 		"clave_unidad" : "1053093",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Cable distribución 5 mm Fast Connect  200M",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3182,6 +3499,7 @@
 	{
 		"id_cumontada" : 5874,
 		"clave_unidad" : "1053208",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMINAL OPT DESB INT 1:9 SCUPC CAB50MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3194,6 +3512,7 @@
 	{
 		"id_cumontada" : 5875,
 		"clave_unidad" : "1053100",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE C\/ACO FASTC\/FASTC CAB RED 3A5MMHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3206,6 +3525,7 @@
 	{
 		"id_cumontada" : 5876,
 		"clave_unidad" : "1053058",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Cable distribución 5 mm Fast Connect  50M",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3218,6 +3538,7 @@
 	{
 		"id_cumontada" : 5877,
 		"clave_unidad" : "1053227",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-300M ESCA-ESCA ZT",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3230,6 +3551,7 @@
 	{
 		"id_cumontada" : 5878,
 		"clave_unidad" : "1053220",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "1: 2 MINI SPLITTER PARA CAJA INTER. ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3242,6 +3564,7 @@
 	{
 		"id_cumontada" : 5879,
 		"clave_unidad" : "1053311",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN 3.2MM F G657A2 B6A2LSZH 5M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3254,6 +3577,7 @@
 	{
 		"id_cumontada" : 5880,
 		"clave_unidad" : "1053313",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN 3.2MM F G657A2 B6A2LSZH 75MFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3266,6 +3590,7 @@
 	{
 		"id_cumontada" : 5881,
 		"clave_unidad" : "1053240",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "FEBS 10 PTOS C_DIV1:9(70\/30) PARED ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3278,6 +3603,7 @@
 	{
 		"id_cumontada" : 5882,
 		"clave_unidad" : "1053101",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE C\/ACO FASTC\/SCAPC CAB RED 3A6MMHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3290,6 +3616,7 @@
 	{
 		"id_cumontada" : 5883,
 		"clave_unidad" : "1053203",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE INT 3MM LSZH SCAPC\/BALA SCAPC10MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3302,6 +3629,7 @@
 	{
 		"id_cumontada" : 5884,
 		"clave_unidad" : "1053306",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 75M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3314,6 +3642,7 @@
 	{
 		"id_cumontada" : 5885,
 		"clave_unidad" : "1053213",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HUB.FEBH 8PTOS DIV.1*1X2 P\/PARED,PTE ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3326,6 +3655,7 @@
 	{
 		"id_cumontada" : 5886,
 		"clave_unidad" : "1053299",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJ DIST FO EXT PREC8P FITDP461C 2S1X2FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3338,6 +3668,7 @@
 	{
 		"id_cumontada" : 5887,
 		"clave_unidad" : "1053206",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMINAL OPT DESB INT 1:9 SCUPC CAB10MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3350,6 +3681,7 @@
 	{
 		"id_cumontada" : 5888,
 		"clave_unidad" : "1053096",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Cable distribución 5 mm Fast Connect  350M",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3362,6 +3694,7 @@
 	{
 		"id_cumontada" : 5889,
 		"clave_unidad" : "1053095",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "Cable distribución 5 mm Fast Connect  300M",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3374,6 +3707,7 @@
 	{
 		"id_cumontada" : 5890,
 		"clave_unidad" : "1053319",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA DIST EXT PREC 10PTOS FDP461A DES FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3386,6 +3720,7 @@
 	{
 		"id_cumontada" : 5891,
 		"clave_unidad" : "1053320",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA DIST EXT PREC 9PTOS FDP461A DES FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3398,6 +3733,7 @@
 	{
 		"id_cumontada" : 5892,
 		"clave_unidad" : "1053077",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE INT 3MM LSZH SCAPC\/BALA SCAPC40MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3410,6 +3746,7 @@
 	{
 		"id_cumontada" : 5893,
 		"clave_unidad" : "1053204",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE INT 3MM LSZH SCAPC\/BALA SCAPC20MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3422,6 +3759,7 @@
 	{
 		"id_cumontada" : 5894,
 		"clave_unidad" : "1053243",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "PUERTOS FEBS INST PARD DIV PLC BA 1:8 ZT",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3434,6 +3772,7 @@
 	{
 		"id_cumontada" : 5895,
 		"clave_unidad" : "1053209",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "TERMINAL OPT BALAN INT 1:8SCUPC CAB10MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3446,6 +3785,7 @@
 	{
 		"id_cumontada" : 5896,
 		"clave_unidad" : "1053217",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA INTERIOR CON 1 SPLITTER 1X2 ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3458,6 +3798,7 @@
 	{
 		"id_cumontada" : 5897,
 		"clave_unidad" : "1053301",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "DIV OPT PLC-102-SC\/APC (461C) T.M.1:2 FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3470,6 +3811,7 @@
 	{
 		"id_cumontada" : 5898,
 		"clave_unidad" : "1053325",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CLIP DE FIJACIÓN TIPO \"P\" FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3482,6 +3824,7 @@
 	{
 		"id_cumontada" : 5899,
 		"clave_unidad" : "1053221",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-5M ESCA-ESCA ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3494,6 +3837,7 @@
 	{
 		"id_cumontada" : 5900,
 		"clave_unidad" : "1053099",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HUBBOX INT P\/2 DIV1:2 1CHA 4PTO S\/DIV HW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3506,6 +3850,7 @@
 	{
 		"id_cumontada" : 5901,
 		"clave_unidad" : "1053226",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB BAJ PRECONADSS 5MM-250M ESCA-ESCA ZT",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3518,6 +3863,7 @@
 	{
 		"id_cumontada" : 5902,
 		"clave_unidad" : "1053314",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN3.2MM F G657A2 B6A2LSZH 110MFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3530,6 +3876,7 @@
 	{
 		"id_cumontada" : 5903,
 		"clave_unidad" : "1053205",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE INT 3MM LSZH SCAPC\/BALA SCAPC30MHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3542,6 +3889,7 @@
 	{
 		"id_cumontada" : 5904,
 		"clave_unidad" : "1053318",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST INT 1H 3MM SC\/APC-SC\/APC 25M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3554,6 +3902,7 @@
 	{
 		"id_cumontada" : 5905,
 		"clave_unidad" : "1053212",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "HERRAJE FIJAR TERM EXT\/GUIA ACER PCFE HW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3566,6 +3915,7 @@
 	{
 		"id_cumontada" : 5906,
 		"clave_unidad" : "1053297",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB CASC DIST 5MM PREC-60M ESCA-ASCA ZTE",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3578,6 +3928,7 @@
 	{
 		"id_cumontada" : 5907,
 		"clave_unidad" : "1053310",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 300M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3590,6 +3941,7 @@
 	{
 		"id_cumontada" : 5908,
 		"clave_unidad" : "1053304",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 5M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3602,6 +3954,7 @@
 	{
 		"id_cumontada" : 5909,
 		"clave_unidad" : "1053309",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAB DIST 1 HILO V3 5MM PRECONECT 250M FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3614,6 +3967,7 @@
 	{
 		"id_cumontada" : 5910,
 		"clave_unidad" : "1053202",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CIERRE C\/ACO SCAPC\/SCAPC CAB RED 3A6MMHW",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3626,6 +3980,7 @@
 	{
 		"id_cumontada" : 5911,
 		"clave_unidad" : "1053322",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA TER INTSC\/UPC DP AF9P FITTB515BDBFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3638,6 +3993,7 @@
 	{
 		"id_cumontada" : 5912,
 		"clave_unidad" : "1053300",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CAJA DIS FO INT F DP410B2C\/APC 2SP1:2 FH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3650,6 +4006,7 @@
 	{
 		"id_cumontada" : 5913,
 		"clave_unidad" : "1053315",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN3.2MM F G657A2 B6A2LSZH 150MFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3662,6 +4019,7 @@
 	{
 		"id_cumontada" : 5914,
 		"clave_unidad" : "1053312",
+		"clave_unidad_secundaria" : null,
 		"descripcion" : "CABLE BLIN 3.2MM F G657A2 B6A2LSZH 50MFH",
 		"id_cunidad" : null,
 		"unidad" : null,
@@ -3670,17 +4028,5 @@
 		"tipo_costeo" : "MATERIALES",
 		"agrupador" : "PRECONECTORIZADOS",
 		"cur_id_constructor" : null
-	},
-	{
-		"id_cumontada": 2822,
-		"clave_unidad": "1000430",
-		"descripcion": "CINTA 19 MM. NEGRA C\/ADHESIVO PVC",
-		"id_cunidad": 4,
-		"unidad": "PZA",
-		"tipo": "SIATEL",
-		"precio_unitario": 10.0,
-		"tipo_costeo": "MATERIALES",
-		"agrupador": "OTROS",
-		"cur_id_constructor": null
 	}
 ]
