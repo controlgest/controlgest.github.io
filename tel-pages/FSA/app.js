@@ -188,6 +188,9 @@ let insertItemManoDeObraAutocompleteList = (autocompleteListManoObra, inputManoO
             if (item.clave_unidad == "N24/0-100" && slcTipoRed.value == "SEC") {
                 divCableUtilizado.hidden = false;
             }
+        } else if (item && item.clave_unidad == 'FN24PM') {
+            txtCantManoObra.value = 1;
+            txtCantManoObra.disabled = true;
         }
     });
     autocompleteListManoObra.appendChild(div);
@@ -229,17 +232,10 @@ let agregarUC = () => {
             return;
         }
 
-        //SOLO PERMITE CAPTURAR UN TIPO DE UNIDAD POR METRAJE (0-100)
         let familiaExistente = row.cells[0].innerHTML.match(/^(FN24[PS])[1-3]$/);
         if (familiaFN24 && familiaExistente && familiaFN24[1] == familiaExistente[1] && mismoAlcance) {
             alert(`Solo se permite una clave ${familiaFN24[1]}1, ${familiaFN24[1]}2 o ${familiaFN24[1]}3 por tipo de red y terminal.`);
             return;
-        }
-
-        //SOLO PERMITIR UN POSTE DEL TIPO QUE SEA
-        if (row.cells[1].innerHTML.includes('POSTE') && txtManoObraArray[1].includes('POSTE') && row.cells[6].innerHTML == slcTerminal.value) {
-            alert('Solo se puede agregar un poste por terminal')
-            return
         }
     }
 
@@ -247,7 +243,7 @@ let agregarUC = () => {
         .then(response => response.json())
         .then(data => {
             data.forEach(item => {
-                if (item.clave_unidad == clave || item.clave_unidad_secundaria == clave) {
+                if (item.clave_unidad == clave) {
                     if (!validarCantidad(item, txtCantManoObra.value)) {
                         return;
                     }
@@ -267,11 +263,11 @@ let agregarUC = () => {
                     UCTable.push({
                         UC_Idcumontada: item.id_cumontada,
                         UC_Cantidad: txtCantManoObra.value,
-                        UC_Clave: item.clave_unidad_secundaria?item.clave_unidad_secundaria:item.clave_unidad,
+                        UC_Clave: item.clave_unidad,
                         UC_Desc: item.descripcion,
                         UC_Unidad: item.unidad,
                         UC_CableUtilizado: item.clave_unidad == "N24/0-100" && slcTipoRed.value == "SEC" ? (slcCableUtilizado.value === "true") : "",
-                        UC_Tipo:item.tipo_costeo,// == 'MATERIALES' && item.agrupador == 'PRECONECTORIZADOS'? 'MATERIAL PRE': item.tipo_costeo == 'MATERIALES'? 'MATERIAL TRA': 'MANO DE OBRA',
+                        UC_Tipo:item.tipo_costeo == 'MATERIALES' && item.agrupador == 'PRECONECTORIZADOS'? 'MATERIAL PRE': item.tipo_costeo == 'MATERIALES'? 'MATERIAL TRA': 'MANO DE OBRA',
                         UC_TipoRed: slcTipoRed.value,
                         UC_Agrupador: item.agrupador,
                         UC_Terminal: document.getElementById('slcTerminal').value
@@ -363,37 +359,6 @@ let sendDataToBot = () => {
     for (let terminal of terminalesSeleccionadas) {
         if (!terminalesConUC.includes(terminal)) {
             alert(`Debe agregar al menos una unidad de construcción para la terminal ${terminal}`);
-            return;
-        }
-
-        const tieneMetrajeSecundario = UCTable.some(item =>
-            item.UC_Terminal === terminal &&
-            item.UC_TipoRed === 'SEC' &&
-            item.UC_Tipo === 'MANO OBRA FUERA SACRE' &&
-            /^FN24S[1-3]$/i.test(item.UC_Clave)
-        );
-
-        if (!tieneMetrajeSecundario) {
-            alert(`Debe agregar una unidad de metraje de mano de obra de red secundaria para la terminal ${terminal}`);
-            return;
-        }
-    }
-
-    const registrosPrincipalConPosteOPlusvalia = UCTable.filter(item =>
-        item.UC_TipoRed === 'PRI' &&
-        (item.UC_Clave === 'FN24PV' || item.UC_Desc.toUpperCase().includes('POSTE'))
-    );
-
-    for (let registro of registrosPrincipalConPosteOPlusvalia) {
-        const tieneMetrajePrincipal = UCTable.some(item =>
-            item.UC_Terminal === registro.UC_Terminal &&
-            item.UC_TipoRed === registro.UC_TipoRed &&
-            item.UC_Tipo === 'MANO OBRA FUERA SACRE' &&
-            /^FN24P[1-3]$/i.test(item.UC_Clave)
-        );
-
-        if (!tieneMetrajePrincipal) {
-            alert(`Debe agregar una unidad de metraje de mano de obra de red principal para la terminal ${registro.UC_Terminal} que tiene poste o plusvalía`);
             return;
         }
     }
@@ -575,14 +540,12 @@ let slcTipoRed_change = (e) => {
                         } else if (slcTipoRed.value == 'PRI' && item.clave_unidad.includes("FN24P") || item.clave_unidad.includes("FN24PV")) {
                             await llenarAutocompleteManoObra(autocompleteListManoObra,inputManoObra,item, value);
                         }
+                    } else if (item.clave_unidad == 'FN24PM') {
+                        await llenarAutocompleteManoObra(autocompleteListManoObra,inputManoObra,item, value);
                     }
                 } else if (chkMateriales.checked) {
                     if (item.tipo == 'SIATEL' && item.agrupador != 'PRECONECTORIZADOS') {
-                        if(slcTipoRed.value == 'PRI' && !item.descripcion.includes('Secundaria')){
-                            await llenarAutocompleteManoObra(autocompleteListManoObra,inputManoObra,item, value);
-                        }else if(slcTipoRed.value == 'SEC' && !item.descripcion.includes('Principal')){
-                            await llenarAutocompleteManoObra(autocompleteListManoObra,inputManoObra,item, value);
-                        }
+                        await llenarAutocompleteManoObra(autocompleteListManoObra,inputManoObra,item, value);
                     }
                 }  else if (chkMatPreconectorizado.checked ) {
                     if (item.tipo == 'SIATEL' && item.agrupador == 'PRECONECTORIZADOS') {
