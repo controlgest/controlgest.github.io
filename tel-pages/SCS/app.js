@@ -149,9 +149,9 @@ let insertItemManoDeObraAutocompleteList = (autocompleteListManoObra, inputManoO
 
     const div = document.createElement('div');
     div.classList.add('manoDeObraAutocompleteList');
-    div.innerHTML = `${item.clave_unidad} / ${item.descripcion} / ${item.unidad}`;
+    div.innerHTML = `${item.clave_unidad} | ${item.descripcion} | ${item.unidad}`;
     div.addEventListener('click', () => {
-        inputManoObra.value = `${item.clave_unidad} / ${item.descripcion} / ${item.unidad}`;
+        inputManoObra.value = `${item.clave_unidad} | ${item.descripcion} | ${item.unidad}`;
         autocompleteListManoObra.innerHTML = '';
     }
     );
@@ -163,17 +163,17 @@ let validarCantidad = (item, cantidad) => {
 
     if (item.clave_unidad.includes("FCEFP5") && !(cantidad >= 1 && cantidad <= 13)) { // 1 a 13 fusiones
         txtCantManoObra.value == ''
-        msg = "Para " + `${item.clave_unidad} / ${item.descripcion} / ${item.unidad}` + "\nSólo se permite capturar la cantidad de 1 a 13 fusiones, intenta nuevamente.";
+        msg = "Para " + `${item.clave_unidad} | ${item.descripcion} | ${item.unidad}` + "\nSólo se permite capturar la cantidad de 1 a 13 fusiones, intenta nuevamente.";
         alert(msg);
         return false;
     } else if (item.clave_unidad.includes("FCEFP6") && !(cantidad >= 14 && cantidad <= 50)) { // 14 a 50 fusiones
         txtCantManoObra.value == ''
-        msg = "Para " + `${item.clave_unidad} / ${item.descripcion} / ${item.unidad}` + "\nSólo se permite capturar la cantidad de 14 a 50 fusiones, intenta nuevamente.";
+        msg = "Para " + `${item.clave_unidad} | ${item.descripcion} | ${item.unidad}` + "\nSólo se permite capturar la cantidad de 14 a 50 fusiones, intenta nuevamente.";
         alert(msg);
         return false;
     } else if (item.clave_unidad.includes("FCEFP7") && !(cantidad >= 51)) { // > 51 fusiones
         txtCantManoObra.value == ''
-        msg = "Para " + `${item.clave_unidad} / ${item.descripcion} / ${item.unidad}` + "\nSólo se permite capturar la cantidad de 51 fusiones en adelante, intenta nuevamente.";
+        msg = "Para " + `${item.clave_unidad} | ${item.descripcion} | ${item.unidad}` + "\nSólo se permite capturar la cantidad de 51 fusiones en adelante, intenta nuevamente.";
         alert(msg);
         return false;
     }
@@ -196,10 +196,10 @@ let agregarUC = () => {
 
     const table = document.getElementById('manoDeObraTable');
 
-    if (txtManoObra.value == '' || txtCantManoObra.value == '' || txtManoObra.value.split(' / ').length != 3)
+    if (txtManoObra.value == '' || txtCantManoObra.value == '' || txtManoObra.value.split(' | ').length != 3)
         return;
 
-    let txtManoObraArray = txtManoObra.value.split(' / ')
+    let txtManoObraArray = txtManoObra.value.split(' | ')
     let clave = txtManoObraArray[0].trim();
 
     for (let i = 0; i < table.rows.length; i++) {
