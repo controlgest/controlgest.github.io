@@ -429,6 +429,19 @@
 		"cur_id_constructor" : null
 	},
 	{
+		"id_cumontada" : 2798,
+		"clave_unidad" : "1000387",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "CLAVO 25 MM. PARA CONCRETO",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 2.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
 		"id_cumontada" : 2804,
 		"clave_unidad" : "1000394",
 		"clave_unidad_secundaria" : null,
@@ -556,6 +569,45 @@
 		"precio_unitario" : 8.0,
 		"tipo_costeo" : "MATERIALES",
 		"agrupador" : "MISCELANEO",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 2932,
+		"clave_unidad" : "1000683",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "CONECTOR P\/CONT. Y CONEX. DEL MENSA",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 15.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 2941,
+		"clave_unidad" : "1000713",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "CINTURON NYLON MEDIANO  193 MM.",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 1.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 2942,
+		"clave_unidad" : "1000715",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "CINTURON NYLON GRANDE  358 MM.",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 1.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
 		"cur_id_constructor" : null
 	},
 	{
@@ -1063,6 +1115,19 @@
 		"precio_unitario" : 1.0,
 		"tipo_costeo" : "MATERIALES",
 		"agrupador" : "MISCELANEO",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 3589,
+		"clave_unidad" : "1024666",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "ET REF AUTOAD 25x38 P\/TERM LTRA W",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 1.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
 		"cur_id_constructor" : null
 	},
 	{
@@ -1789,6 +1854,19 @@
 		"unidad" : "M",
 		"tipo" : "SIATEL",
 		"precio_unitario" : 14.0,
+		"tipo_costeo" : "MATERIALES",
+		"agrupador" : "OTROS",
+		"cur_id_constructor" : null
+	},
+	{
+		"id_cumontada" : 4406,
+		"clave_unidad" : "1046965",
+		"clave_unidad_secundaria" : null,
+		"descripcion" : "REMATE PREFORMA CAB\/ADSS 4 Y 7KN 13",
+		"id_cunidad" : 4,
+		"unidad" : "PZA",
+		"tipo" : "SIATEL",
+		"precio_unitario" : 171.0,
 		"tipo_costeo" : "MATERIALES",
 		"agrupador" : "OTROS",
 		"cur_id_constructor" : null
@@ -2997,7 +3075,7 @@
 		"id_cunidad" : 0,
 		"unidad" : null,
 		"tipo" : "SIATEL",
-		"precio_unitario" : 0.0,
+		"precio_unitario" : 4.0,
 		"tipo_costeo" : "MATERIALES",
 		"agrupador" : "OTROS",
 		"cur_id_constructor" : null
